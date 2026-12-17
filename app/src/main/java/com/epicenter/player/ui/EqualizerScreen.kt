@@ -108,7 +108,7 @@ private fun PresetCard(name: String, icon: ImageVector, selected: Boolean, modif
         Column(
             Modifier.fillMaxWidth().cardStyle(highlight = selected, radius = 30.dp)
                 .pointerInput(onLong) {
-                    androidx.compose.foundation.gestures.detectTapGestures(
+                    detectTapGestures(
                         onTap = { onClick() },
                         onLongPress = { if (onLong != null) menu = true }
                     )
