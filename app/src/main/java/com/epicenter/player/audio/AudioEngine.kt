@@ -309,7 +309,7 @@ class AudioEngine(private val context: Context) {
         customEqPresets = customEqPresets.filter { it.id != id }
         store.saveCustomPresets(customEqPresets)
     }
-
+    @JvmName("applyExportFormat")
     fun setExportFormat(format: ExportFormat) {
         exportFormat = format
         store.exportFormat = format.ordinal
